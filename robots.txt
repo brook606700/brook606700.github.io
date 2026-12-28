@@ -1,4 +1,28 @@
 User-agent: *
 Allow: /
+
+# GEO (Generative Engine Optimization): allow AI search & answer engine crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://brook606700.github.io/sitemap.xml
 Sitemap: https://brook606700.github.io/sitemap.txt
+Sitemap: https://brook606700.github.io/kumano/sitemap.xml

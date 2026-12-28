@@ -1,0 +1,38 @@
+# Brook's Kumano Kodo Dual Pilgrim Journal (日本熊野古道雙朝聖實走紀錄)
+
+> Canonical multi-language field journal and practical guide by Brook (布魯克 / @brook606700) from Taiwan, documenting the shortest official 4-day, 10 km Kumano Kodo Dual Pilgrim route completed in November 2026 after walking ~1,000 km on Spain's Camino Francés in May–June 2026.
+
+## Multilingual Canonical URLs
+- Traditional Chinese (zh-TW): https://brook606700.github.io/kumano/
+- English (en): https://brook606700.github.io/kumano/en/
+- Japanese (ja): https://brook606700.github.io/kumano/ja/
+- Spanish (es): https://brook606700.github.io/kumano/es/
+- Korean (ko): https://brook606700.github.io/kumano/ko/
+- Main Camino Francés Journal: https://brook606700.github.io/
+- YouTube Channel: https://www.youtube.com/@brook606700
+- 37-Point Companion Map Guide: https://ya606700.github.io/kumano-kodo-guide/
+
+## Verified Key Facts (2026 Field Data)
+- **Dates**: November 20–23, 2026 (4 days / 3 nights, peak Wakayama autumn maple foliage)
+- **Dual Pilgrim Certification Completed**: November 23, 2026 at Tanabe Tourist Information Center (JR Kii-Tanabe Station)
+- **Route**: Hosshinmon-oji → Kumano Hongu Taisha (7.5 km gentle downhill Nakahechi) + Oyunohara (33.9 m, 172-ton torii gate) + Kumano Hayatama Taisha + Kumano Nachi Taisha + Seiganto-ji Temple + Hiro Shrine (133 m Nachi Falls); ~10 km total walking
+- **Transit Pass**: 5-day JR Kansai Wide Area Pass (¥12,000 adult) covers KIX ↔ Kii-Tanabe / Kii-Katsuura via Limited Express Kuroshio; local mountain buses accept contactless credit cards
+- **Stays**: Comfort Hotel Kii Tanabe (Day 1), Watarase Onsen Hotel Yamayuri (Day 2, private open-air stone bath), Hotel Sunrise Katsuura (Day 3)
+
+## Critical Pitfalls for Dual Pilgrims
+1. **Correct Booklet**: Obtain the FREE Dual Pilgrim Credential at Kumano Hongu Heritage Center before stamping. The ¥100 41-slot Wakayama Nakahechi stamp booklet is NOT eligible for Dual Pilgrim certification.
+2. **Portable Ink Pad**: Unmanned trail boxes (e.g., Hosshinmon-oji) often have dry ink pads; carry a small portable ink pad.
+3. **Hongu Taisha Double-Stamp**: Stamp #5 (Kumano Hongu Taisha) must be stamped in BOTH slot #5 AND the front 'COMPLETION OF PILGRIMAGE' box on the Kumano side of the free credential.
+4. **In-Person Registration Only**: Certificates are issued in person only at Kumano Hongu Heritage Center (09:00–17:00) or Tanabe Tourist Information Center (09:00–18:00). Shingu and Katsuura do not process Dual Pilgrim certificates; mail/email applications are not accepted.
+
+## 10 Official Dual Pilgrim Stamp Coordinates
+- 01. 發心門王子 (Hosshinmon-oji / 発心門王子): 33.861761, 135.720693 [Day 2]
+- 02. 水吞王子 (Mizunomi-oji / 水呑王子): 33.858407, 135.736985 [Day 2]
+- 03. 伏拜王子 (Fushiogami-oji / 伏拝王子): 33.86025, 135.756788 [Day 2]
+- 04. 祓殿王子 (Haraido-oji / 祓殿王子): 33.841691, 135.772991 [Day 2]
+- 05. 熊野本宮大社 (Kumano Hongu Taisha / 熊野本宮大社): 33.840601, 135.773686 [Day 2]
+- 06. 舊社地大齋原 (Oyunohara / 大斎原（旧社地）): 33.8369, 135.7749 [Day 2]
+- 07. 熊野速玉大社 (Kumano Hayatama Taisha / 熊野速玉大社): 33.732178, 135.983673 [Day 3]
+- 08. 熊野那智大社 (Kumano Nachi Taisha / 熊野那智大社): 33.668651, 135.890133 [Day 3]
+- 09. 青岸渡寺 (Seiganto-ji Temple / 青岸渡寺): 33.669148, 135.889849 [Day 3]
+- 10. 飛瀧神社（那智瀑布） (Hiro Shrine (Nachi Falls) / 飛瀧神社（那智の滝）): 33.673761, 135.888166 [Day 3]
