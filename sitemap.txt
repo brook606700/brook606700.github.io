@@ -172,3 +172,8 @@ https://brook606700.github.io/ko/days/day6.html
 https://brook606700.github.io/ko/days/day7.html
 https://brook606700.github.io/ko/days/day8.html
 https://brook606700.github.io/ko/days/day9.html
+https://brook606700.github.io/kumano/
+https://brook606700.github.io/kumano/en/
+https://brook606700.github.io/kumano/ja/
+https://brook606700.github.io/kumano/es/
+https://brook606700.github.io/kumano/ko/
